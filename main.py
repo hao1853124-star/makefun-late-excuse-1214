@@ -50,6 +50,10 @@ def audit(line: str) -> list[str]:
         problems.append("exactly one goose; a flock is a different story")
     if not 14 <= len(line.split()) <= 24:
         problems.append("long enough to picture, short enough to blurt")
+    if not line.endswith("."):
+        problems.append("end with a full stop; the goose has spoken")
+    if "parking spot, then" not in line:
+        problems.append("seizure, comma, guard duty: keep the sequence")
     return problems
 
 
